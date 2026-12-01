@@ -596,7 +596,7 @@ BLOCKS.tela = {
         const cw = 940, top = Math.max(tBottom(L) + 80, 560);
         const ratio = I && I.naturalWidth ? I.naturalHeight / I.naturalWidth : .6;
         const maxH = 1560 - top - (C.empty ? 0 : C.height + 60);
-        const chh = Math.min(cw * ratio * 1.25, maxH);
+        const chh = Math.min(cw * ratio * (zm > 1.2 ? 1.25 : 1), maxH);
         const p = E.out5(prog(lt, .1, .9));
         x.save(); x.globalAlpha = clamp(p * 2);
         x.translate(540, top + chh / 2 + (1 - p) * 420); x.rotate((1 - p) * -4 * Math.PI / 180); x.scale(1, 1 - (1 - p) * .2); x.translate(-540, -(top + chh / 2));
