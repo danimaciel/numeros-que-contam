@@ -253,7 +253,7 @@ function drawEndcard(x, lt, K) {
     x.globalAlpha = fa(3.3); x.drawImage(logo, 540 - w / 2, fy + 95 - h / 2, w, h);
   }
   const as = (K.assinatura || '').toUpperCase();
-  if (as) { x.globalAlpha = fa(3.2); drawText(x, as, 540, fy + 200, { size: fitSize(as, 24, 920, false), color: shade(T.bg, .3), align: 'center', ls: 1.5 }); }
+  if (as) { x.globalAlpha = fa(3.2); drawText(x, as, 540, fy + 200, { size: fitSize(as, 24, 920, false), color: shade(T.bg, .12), align: 'center', ls: 1.5 }); }
   if (K.link) { x.globalAlpha = fa(3.3); drawText(x, K.link, 540, fy + 262, { size: fitSize(K.link, 26, 940, true), bold: true, color: T.bg, align: 'center' }); }
   x.restore();
 }
@@ -291,7 +291,7 @@ function drawEndcardH(x, lt, K) {
     x.globalAlpha = fa(3.1); x.drawImage(logo, 90, fy + 90 - h / 2, w, h);
   }
   const as = (K.assinatura || '').toUpperCase();
-  if (as) { x.globalAlpha = fa(3.2); drawText(x, as, 1830, fy + 78, { size: fitSize(as, 26, 1200, false), color: shade(T.bg, .3), align: 'right', ls: 1.5 }); }
+  if (as) { x.globalAlpha = fa(3.2); drawText(x, as, 1830, fy + 78, { size: fitSize(as, 26, 1200, false), color: shade(T.bg, .12), align: 'right', ls: 1.5 }); }
   if (K.link) { x.globalAlpha = fa(3.3); drawText(x, K.link, 1830, fy + 128, { size: fitSize(K.link, 30, 1200, true), bold: true, color: T.bg, align: 'right' }); }
   x.restore();
 }
